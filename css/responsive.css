@@ -1,0 +1,162 @@
+/* Mobile menu */
+@media (max-width: 1023px) {
+  .navbar__toggle {
+    display: flex;
+  }
+
+  .navbar__menu {
+    position: fixed;
+    top: var(--nav-height);
+    left: 0;
+    right: 0;
+    background: var(--color-white);
+    flex-direction: column;
+    padding: 1.5rem;
+    gap: 0.5rem;
+    box-shadow: var(--shadow-medium);
+    transform: translateY(-120%);
+    opacity: 0;
+    visibility: hidden;
+    transition: transform var(--transition), opacity var(--transition), visibility var(--transition);
+  }
+
+  [data-theme="dark"] .navbar__menu {
+    background: var(--color-surface-alt);
+  }
+
+  .navbar__menu.open {
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .navbar__link {
+    color: var(--color-text) !important;
+    width: 100%;
+    padding: 0.75rem 1rem;
+  }
+
+  .navbar__cta {
+    display: none;
+  }
+
+  .about__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about__values {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .quality__steps {
+    grid-template-columns: 1fr;
+  }
+
+  .timeline {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+    padding-inline-start: 2rem;
+  }
+
+  .timeline::before {
+    top: 0;
+    bottom: 0;
+    left: 1.75rem;
+    right: auto;
+    width: 3px;
+    height: auto;
+  }
+
+  .timeline__line {
+    top: 0;
+    left: 1.75rem;
+    width: 3px !important;
+    height: 0;
+  }
+
+  .timeline.visible .timeline__line {
+    height: 90%;
+  }
+
+  .timeline__step {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    text-align: start;
+    min-width: auto;
+  }
+
+  .timeline__node {
+    margin: 0;
+    flex-shrink: 0;
+  }
+
+  .gallery-grid {
+    columns: 2;
+  }
+
+  .contact__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 639px) {
+  :root {
+    --section-padding: 3.5rem;
+  }
+
+  .hero__stats {
+    grid-template-columns: 1fr;
+  }
+
+  .about__highlights {
+    grid-template-columns: 1fr;
+  }
+
+  .about__values {
+    grid-template-columns: 1fr;
+  }
+
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .products__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-grid {
+    columns: 1;
+  }
+
+  .footer__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer__newsletter {
+    flex-direction: column;
+  }
+
+  .contact__actions {
+    flex-direction: column;
+  }
+
+  .contact__actions .btn {
+    width: 100%;
+  }
+}
+
+@media (min-width: 1280px) {
+  .container {
+    padding-inline: 2rem;
+  }
+}

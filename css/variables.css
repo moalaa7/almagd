@@ -1,0 +1,47 @@
+:root {
+  --color-primary: #1E5631;
+  --color-primary-dark: #163d24;
+  --color-accent: #4CAF50;
+  --color-gold: #D4AF37;
+  --color-white: #FFFFFF;
+  --color-surface: #F5F5F5;
+  --color-surface-alt: #EBEBEB;
+  --color-text: #1a1a1a;
+  --color-text-muted: #5a5a5a;
+  --color-border: rgba(30, 86, 49, 0.12);
+  --color-overlay: rgba(15, 31, 20, 0.65);
+
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-heading: 'Poppins', system-ui, sans-serif;
+
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-full: 9999px;
+
+  --shadow-soft: 0 4px 24px rgba(0, 0, 0, 0.08);
+  --shadow-medium: 0 8px 32px rgba(0, 0, 0, 0.12);
+  --shadow-glow: 0 0 40px rgba(76, 175, 80, 0.15);
+
+  --nav-height: 4.5rem;
+  --section-padding: 5rem;
+  --container-max: 1200px;
+  --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+  --glass-bg: rgba(255, 255, 255, 0.12);
+  --glass-border: rgba(255, 255, 255, 0.2);
+}
+
+[data-theme="dark"] {
+  --color-surface: #0f1f14;
+  --color-surface-alt: #1a2e1f;
+  --color-text: #f0f0f0;
+  --color-text-muted: #a8b5aa;
+  --color-border: rgba(255, 255, 255, 0.1);
+  --color-overlay: rgba(0, 0, 0, 0.75);
+  --shadow-soft: 0 4px 24px rgba(0, 0, 0, 0.3);
+  --shadow-medium: 0 8px 32px rgba(0, 0, 0, 0.4);
+  --glass-bg: rgba(255, 255, 255, 0.06);
+  --glass-border: rgba(255, 255, 255, 0.1);
+}
