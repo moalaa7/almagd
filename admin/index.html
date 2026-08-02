@@ -1,185 +1,194 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Fresh Diamond Admin</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/variables.css">
-  <link rel="stylesheet" href="../css/base.css">
-  <link rel="stylesheet" href="../css/components.css">
-  <link rel="stylesheet" href="../css/utilities.css">
-  <style>
-    body {
-      min-height: 100vh;
-      display: grid;
-      place-items: center;
-      background: linear-gradient(135deg, #0f1f14 0%, #1e5631 100%);
-      color: var(--color-text);
-      padding: 2rem;
-    }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fresh Diamond Admin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/utilities.css">
+    <style>
+        body {
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            background: linear-gradient(135deg, #0f1f14 0%, #1e5631 100%);
+            color: var(--color-text);
+            padding: 2rem;
+        }
 
-    .admin-shell {
-      width: min(100%, 980px);
-      display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
-      gap: 0;
-      border-radius: 1.5rem;
-      overflow: hidden;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.3);
-      background: rgba(255,255,255,0.96);
-    }
+        .admin-shell {
+            width: min(100%, 980px);
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 0;
+            border-radius: 1.5rem;
+            overflow: hidden;
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.3);
+            background: rgba(255, 255, 255, 0.96);
+        }
 
-    .admin-panel {
-      padding: 2.5rem;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      background: linear-gradient(145deg, #ffffff 0%, #f4f8f4 100%);
-    }
+        .admin-panel {
+            padding: 2.5rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            background: linear-gradient(145deg, #ffffff 0%, #f4f8f4 100%);
+        }
 
-    .admin-hero {
-      padding: 2.5rem;
-      background: linear-gradient(135deg, rgba(30,86,49,0.95), rgba(76,175,80,0.95));
-      color: white;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      gap: 1rem;
-    }
+        .admin-hero {
+            padding: 2.5rem;
+            background: linear-gradient(135deg, rgba(30, 86, 49, 0.95), rgba(76, 175, 80, 0.95));
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 1rem;
+        }
 
-    .admin-logo {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.7rem;
-      font-family: var(--font-heading);
-      font-weight: 700;
-      font-size: 1.1rem;
-      color: var(--color-primary);
-      margin-bottom: 1rem;
-    }
+        .admin-logo {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.7rem;
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: var(--color-primary);
+            margin-bottom: 1rem;
+        }
 
-    .admin-logo__icon {
-      width: 2.5rem;
-      height: 2.5rem;
-      display: grid;
-      place-items: center;
-      border-radius: 0.75rem;
-      background: var(--color-gold);
-      color: var(--color-primary-dark);
-      font-weight: 800;
-    }
+        .admin-logo__icon {
+            width: 2.5rem;
+            height: 2.5rem;
+            display: grid;
+            place-items: center;
+            border-radius: 0.75rem;
+            background: var(--color-gold);
+            color: var(--color-primary-dark);
+            font-weight: 800;
+        }
 
-    .admin-hero h1 {
-      font-size: clamp(1.7rem, 3vw, 2.4rem);
-      color: white;
-    }
+        .admin-hero h1 {
+            font-size: clamp(1.7rem, 3vw, 2.4rem);
+            color: white;
+        }
 
-    .admin-hero p {
-      color: rgba(255,255,255,0.9);
-      line-height: 1.7;
-    }
+        .admin-hero p {
+            color: rgba(255, 255, 255, 0.9);
+            line-height: 1.7;
+        }
 
-    .admin-form {
-      display: grid;
-      gap: 1rem;
-    }
+        .admin-form {
+            display: grid;
+            gap: 1rem;
+        }
 
-    .admin-form .form-group {
-      margin-bottom: 0;
-    }
+        .admin-form .form-group {
+            margin-bottom: 0;
+        }
 
-    .admin-actions {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 1rem;
-      margin-top: 0.25rem;
-    }
+        .admin-actions {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            margin-top: 0.25rem;
+        }
 
-    .admin-link {
-      color: var(--color-accent);
-      font-weight: 600;
-      font-size: 0.95rem;
-    }
+        .admin-link {
+            color: var(--color-accent);
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
 
-    .admin-status {
-      margin-top: 1rem;
-      padding: 0.85rem 1rem;
-      border-radius: 0.75rem;
-      background: #f3fbf3;
-      color: #2b6a2f;
-      font-size: 0.95rem;
-      display: none;
-    }
+        .admin-status {
+            margin-top: 1rem;
+            padding: 0.85rem 1rem;
+            border-radius: 0.75rem;
+            background: #f3fbf3;
+            color: #2b6a2f;
+            font-size: 0.95rem;
+            display: none;
+        }
 
-    .admin-status.is-success {
-      display: block;
-      background: #eaf8eb;
-    }
+        .admin-status.is-success {
+            display: block;
+            background: #eaf8eb;
+        }
 
-    @media (max-width: 860px) {
-      .admin-shell {
-        grid-template-columns: 1fr;
-      }
+        @media (max-width: 860px) {
+            .admin-shell {
+                grid-template-columns: 1fr;
+            }
 
-      .admin-hero {
-        order: -1;
-      }
-    }
-  </style>
+            .admin-hero {
+                order: -1;
+            }
+        }
+    </style>
 </head>
+
 <body>
-  <div class="admin-shell">
-    <section class="admin-panel">
-      <a href="../" class="admin-logo">
-        <span class="admin-logo__icon">AM</span>
-        <span>Al Magd Admin</span>
-      </a>
-      <h2 style="font-size: 1.65rem; margin-bottom: 0.5rem;">Sign in to manage your website</h2>
-      <p style="color: var(--color-text-muted); margin-bottom: 1.25rem;">Use the demo credentials below to continue.</p>
-      <form class="admin-form" id="admin-form">
-        <div class="form-group">
-          <label class="form-label" for="username">Username</label>
-          <input class="form-input" id="username" name="username" type="text" placeholder="admin" required>
-        </div>
-        <div class="form-group">
-          <label class="form-label" for="password">Password</label>
-          <input class="form-input" id="password" name="password" type="password" placeholder="admin123" required>
-        </div>
-        <div class="admin-actions">
-          <a class="admin-link" href="../">Back to site</a>
-          <button class="btn btn--primary" type="submit">Sign in</button>
-        </div>
-      </form>
-      <div class="admin-status" id="admin-status">Demo credentials: admin / admin123</div>
-    </section>
-    <aside class="admin-hero">
-      <p style="text-transform: uppercase; letter-spacing: 0.2em; font-size: 0.8rem; opacity: 0.9;">Admin Dashboard</p>
-      <h1>Control content, updates, and export inquiries in one place.</h1>
-      <p>Welcome to your publishing workspace. Manage sections, product highlights, and site announcements with a streamlined, secure experience.</p>
-    </aside>
-  </div>
+    <div class="admin-shell">
+        <section class="admin-panel">
+            <a href="../" class="admin-logo">
+                <span class="admin-logo__icon">AM</span>
+                <span>Al Magd Admin</span>
+            </a>
+            <h2 style="font-size: 1.65rem; margin-bottom: 0.5rem;">Sign in to manage your website</h2>
+            <p style="color: var(--color-text-muted); margin-bottom: 1.25rem;">Use the demo credentials below to
+                continue.</p>
+            <form class="admin-form" id="admin-form">
+                <div class="form-group">
+                    <label class="form-label" for="username">Username</label>
+                    <input class="form-input" id="username" name="username" type="text" placeholder="admin" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="password">Password</label>
+                    <input class="form-input" id="password" name="password" type="password" placeholder="admin123"
+                        required>
+                </div>
+                <div class="admin-actions">
+                    <a class="admin-link" href="../">Back to site</a>
+                    <button class="btn btn--primary" type="submit">Sign in</button>
+                </div>
+            </form>
+            <div class="admin-status" id="admin-status">Demo credentials: admin / admin123</div>
+        </section>
+        <aside class="admin-hero">
+            <p style="text-transform: uppercase; letter-spacing: 0.2em; font-size: 0.8rem; opacity: 0.9;">Admin
+                Dashboard</p>
+            <h1>Control content, updates, and export inquiries in one place.</h1>
+            <p>Welcome to your publishing workspace. Manage sections, product highlights, and site announcements with a
+                streamlined, secure experience.</p>
+        </aside>
+    </div>
 
-  <script>
-    const form = document.getElementById('admin-form');
-    const status = document.getElementById('admin-status');
+    <script>
+        const form = document.getElementById('admin-form');
+        const status = document.getElementById('admin-status');
 
-    form.addEventListener('submit', (event) => {
-      event.preventDefault();
-      const username = document.getElementById('username').value.trim();
-      const password = document.getElementById('password').value;
+        form.addEventListener('submit', (event) => {
+            event.preventDefault();
+            const username = document.getElementById('username').value.trim();
+            const password = document.getElementById('password').value;
 
-      if (username === 'admin' && password === 'admin123') {
-        status.textContent = 'Welcome back, admin. You are now signed in.';
-        status.classList.add('is-success');
-      } else {
-        status.textContent = 'Invalid credentials. Please try admin / admin123.';
-        status.classList.add('is-success');
-      }
-    });
-  </script>
+            if (username === 'admin' && password === 'admin123') {
+                status.textContent = 'Welcome back, admin. You are now signed in.';
+                status.classList.add('is-success');
+            } else {
+                status.textContent = 'Invalid credentials. Please try admin / admin123.';
+                status.classList.add('is-success');
+            }
+        });
+    </script>
 </body>
+
 </html>
